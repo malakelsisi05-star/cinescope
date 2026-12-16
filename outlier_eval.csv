@@ -1,0 +1,4 @@
+method,Precision,Recall,F1,AUC
+IQR,0.028,0.093,0.044,0.483
+Z-Score,0.024,0.026,0.025,0.528
+Standard Deviation,0.024,0.026,0.025,0.528

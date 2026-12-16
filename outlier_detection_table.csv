@@ -1,0 +1,101 @@
+title,budget,revenue,popularity,runtime,vote_average,vote_count,original_language,genres,main_genre,release_year,release_month,success,roi
+Toy Story,30000000.0,373554033.0,21.946943,81.0,7.7,5415.0,en,Animation|Comedy|Family,Animation,1995.0,10.0,Hit,12.4518011
+Jumanji,65000000.0,262797249.0,17.015539,104.0,6.9,2413.0,en,Adventure|Fantasy|Family,Adventure,1995.0,12.0,Hit,4.0430346
+Grumpier Old Men,,,11.7129,101.0,6.5,92.0,en,Romance|Comedy,Romance,1995.0,12.0,,
+Father of the Bride Part II,,76578911.0,8.387519,106.0,5.7,173.0,en,Comedy,Comedy,1995.0,2.0,,
+Heat,60000000.0,187436818.0,17.924927,170.0,7.7,1886.0,en,Action|Crime|Drama|Thriller,Action,1995.0,12.0,Hit,3.123946966666667
+Sabrina,58000000.0,,6.677277,127.0,6.2,141.0,en,Comedy|Romance,Comedy,1995.0,12.0,,
+Sudden Death,35000000.0,64350171.0,5.23158,106.0,5.5,174.0,en,Action|Adventure|Thriller,Action,1995.0,12.0,Hit,1.8385763142857143
+GoldenEye,58000000.0,352194034.0,14.686036,130.0,6.6,1194.0,en,Adventure|Action|Thriller,Adventure,1995.0,11.0,Hit,6.072310931034483
+The American President,62000000.0,107879496.0,6.318445,106.0,6.5,199.0,en,Comedy|Drama|Romance,Comedy,1995.0,11.0,Hit,1.739991870967742
+Dracula: Dead and Loving It,,,5.430331,88.0,5.7,210.0,en,Comedy|Horror,Comedy,1995.0,12.0,,
+Balto,,11348324.0,12.140733,78.0,7.1,423.0,en,Family|Animation|Adventure,Family,1995.0,12.0,,
+Nixon,44000000.0,13681765.0,5.092,192.0,7.1,72.0,en,History|Drama,History,1995.0,12.0,Flop,0.31094920454545455
+Cutthroat Island,98000000.0,10017322.0,7.284477,119.0,5.7,137.0,en,Action|Adventure,Action,1995.0,12.0,Flop,0.10221757142857144
+Casino,52000000.0,116112375.0,10.137389,178.0,7.8,1343.0,en,Drama|Crime,Drama,1995.0,11.0,Hit,2.2329302884615383
+Sense and Sensibility,16500000.0,135000000.0,10.673167,136.0,7.2,364.0,en,Drama|Romance,Drama,1995.0,12.0,Hit,8.181818181818182
+Four Rooms,4000000.0,4300000.0,9.026586,98.0,6.5,539.0,en,Crime|Comedy,Crime,1995.0,12.0,Hit,1.075
+Ace Ventura: When Nature Calls,30000000.0,212385533.0,8.205448,90.0,6.1,1128.0,en,Crime|Comedy|Adventure,Crime,1995.0,11.0,Hit,7.079517766666667
+Money Train,60000000.0,35431113.0,7.337906,103.0,5.4,224.0,en,Action|Comedy|Crime,Action,1995.0,11.0,Flop,0.59051855
+Get Shorty,30250000.0,115101622.0,12.669608,105.0,6.4,305.0,en,Comedy|Thriller|Crime,Comedy,1995.0,10.0,Hit,3.805012297520661
+Copycat,,,10.701801,124.0,6.5,199.0,en,Drama|Thriller,Drama,1995.0,10.0,,
+Assassins,50000000.0,30303072.0,11.065939,132.0,6.0,394.0,en,Action|Adventure|Crime|Thriller,Action,1995.0,10.0,Flop,0.60606144
+Powder,,,12.133094,111.0,6.3,143.0,en,Drama|Fantasy|Science Fiction|Thriller,Drama,1995.0,10.0,,
+Leaving Las Vegas,3600000.0,49800000.0,10.332025,112.0,7.1,365.0,en,Drama|Romance,Drama,1995.0,10.0,Hit,13.833333333333334
+Now and Then,12000000.0,27400000.0,8.681325,100.0,6.6,91.0,en,Comedy|Drama|Family,Comedy,1995.0,10.0,Hit,2.283333333333333
+The City of Lost Children,18000000.0,1738611.0,9.822423,108.0,7.6,308.0,fr,Fantasy|Science Fiction|Adventure,Fantasy,1995.0,5.0,Flop,0.0965895
+Dangerous Minds,,180000000.0,9.481338,99.0,6.4,249.0,en,Drama|Crime,Drama,1995.0,8.0,,
+Twelve Monkeys,29500000.0,168840000.0,12.297305,129.0,7.4,2470.0,en,Science Fiction|Thriller|Mystery,Science Fiction,1995.0,12.0,Hit,5.7233898305084745
+Wings of Courage,,,0.745542,50.0,6.8,4.0,fr,Romance|Adventure,Romance,1996.0,9.0,,
+Babe,30000000.0,254134910.0,14.404764,89.0,6.0,756.0,en,Fantasy|Drama|Comedy|Family,Fantasy,1995.0,7.0,Hit,8.471163666666667
+Dead Man Walking,11000000.0,39363635.0,6.891317,122.0,7.3,350.0,en,Drama,Drama,1995.0,12.0,Hit,3.5785122727272727
+Across the Sea of Time,,,0.114469,51.0,3.5,2.0,en,Adventure|History|Drama|Family,Adventure,1995.0,10.0,,
+It Takes Two,,,7.777735,101.0,6.1,149.0,en,Comedy|Family|Romance,Comedy,1995.0,11.0,,
+Clueless,12000000.0,,9.882383,97.0,6.9,828.0,en,Comedy|Drama|Romance,Comedy,1995.0,7.0,,
+Dead Presidents,10000000.0,,9.87957,119.0,6.6,80.0,en,Action|Crime|Drama|History,Action,1995.0,10.0,,
+Restoration,19000000.0,,10.979269,117.0,6.3,30.0,en,Drama|Romance,Drama,1995.0,12.0,,
+Mortal Kombat,18000000.0,122195920.0,10.870138,101.0,5.4,452.0,en,Action|Fantasy,Action,1995.0,8.0,Hit,6.788662222222222
+To Die For,20000000.0,21284514.0,10.448481,106.0,6.7,177.0,en,Fantasy|Drama|Comedy|Thriller,Fantasy,1995.0,5.0,Hit,1.0642257
+Se7en,33000000.0,327311859.0,18.45743,127.0,8.1,5915.0,en,Crime|Mystery|Thriller,Crime,1995.0,9.0,Hit,9.918541181818181
+Pocahontas,55000000.0,346079773.0,13.280069,81.0,6.7,1509.0,en,Adventure|Animation|Drama|Family,Adventure,1995.0,6.0,Hit,6.292359509090909
+The Usual Suspects,6000000.0,23341568.0,16.302466,106.0,8.1,3334.0,en,Drama|Crime|Thriller,Drama,1995.0,7.0,Hit,3.890261333333333
+Mighty Aphrodite,15000000.0,6700000.0,15.899134,95.0,6.7,145.0,en,Comedy|Romance,Comedy,1995.0,9.0,Flop,0.44666666666666666
+The Postman,,,10.168437,108.0,7.6,181.0,it,Comedy|Drama|Romance,Comedy,1994.0,9.0,,
+The Indian in the Cupboard,45000000.0,,10.673296,96.0,5.9,136.0,en,Adventure|Family|Fantasy,Adventure,1995.0,7.0,,
+Mr. Holland's Opus,,106269971.0,7.137117,137.0,6.9,115.0,en,Music|Drama|Family,Music,1995.0,12.0,,
+Don't Be a Menace to South Central While Drinking Your Juice in the Hood,,,11.700115,89.0,6.2,192.0,en,Comedy,Comedy,1996.0,1.0,,
+Bio-Dome,15000000.0,,6.387469,88.0,4.4,110.0,en,Comedy,Comedy,1996.0,1.0,,
+Friday,3500000.0,28215918.0,14.56965,91.0,7.0,513.0,en,Comedy,Comedy,1995.0,4.0,Hit,8.061690857142857
+From Dusk Till Dawn,19000000.0,25836616.0,15.339153,108.0,6.9,1644.0,en,Horror|Action|Thriller|Crime,Horror,1996.0,1.0,Hit,1.3598218947368421
+Les Miserables,,,1.479446,175.0,6.6,8.0,fr,Drama|History,Drama,1995.0,3.0,,
+Bed of Roses,,19030691.0,10.412194,87.0,5.1,27.0,en,Drama|Romance,Drama,1996.0,1.0,,
+Screamers,20000000.0,5781885.0,12.758848,108.0,6.1,154.0,en,Horror|Science Fiction,Horror,1995.0,9.0,Flop,0.28909425
+The Juror,44000000.0,,6.010579,118.0,5.5,91.0,en,Drama|Thriller,Drama,1996.0,2.0,,
+Things to Do in Denver When You're Dead,8000000.0,529766.0,4.486179,116.0,6.7,87.0,en,Drama|Crime,Drama,1995.0,12.0,Flop,0.06622075
+White Squall,38000000.0,10300000.0,9.568604,129.0,6.3,86.0,en,Action|Drama,Action,1996.0,2.0,Flop,0.2710526315789474
+Black Sheep,,32.0,8.963037,87.0,6.0,124.0,en,Comedy,Comedy,1996.0,2.0,,
+Nick of Time,8169363.0,8175346.0,6.848591,90.0,6.1,190.0,en,Crime|Drama|Thriller,Crime,1995.0,11.0,Hit,1.000732370443081
+Mary Reilly,47000000.0,12379402.0,12.866139,104.0,5.7,77.0,en,Drama|Horror|Thriller|Romance,Drama,1996.0,2.0,Flop,0.2633915319148936
+Vampire in Brooklyn,14000000.0,19800000.0,9.071127,100.0,4.5,113.0,en,Comedy|Horror|Romance,Comedy,1995.0,10.0,Hit,1.4142857142857144
+Beautiful Girls,,,4.670562,112.0,6.6,103.0,en,Comedy|Drama|Romance,Comedy,1996.0,2.0,,
+Broken Arrow,50000000.0,150270147.0,14.957626,108.0,5.7,459.0,en,Action|Adventure|Drama|Thriller,Action,1996.0,2.0,Hit,3.00540294
+La Haine,3000000.0,,12.108196,98.0,7.9,695.0,fr,Drama,Drama,1995.0,5.0,,
+Bottle Rocket,7000000.0,560069.0,6.904831,91.0,6.8,285.0,en,Comedy|Crime|Drama,Comedy,1996.0,2.0,Flop,0.08000985714285715
+Happy Gilmore,12000000.0,41205099.0,9.592265,92.0,6.5,767.0,en,Comedy,Comedy,1996.0,2.0,Hit,3.43375825
+The Bridges of Madison County,24000000.0,182016617.0,5.951077,135.0,7.3,397.0,en,Drama|Romance,Drama,1995.0,5.0,Hit,7.584025708333333
+Muppet Treasure Island,,34327391.0,6.902423,100.0,6.5,93.0,en,Action|Comedy|Music|Family|Adventure,Action,1996.0,2.0,,
+Braveheart,72000000.0,210000000.0,20.755149,177.0,7.7,3404.0,en,Action|Drama|History|War,Action,1995.0,5.0,Hit,2.9166666666666665
+Taxi Driver,1300000.0,28262574.0,14.092713,114.0,8.1,2632.0,en,Crime|Drama,Crime,1976.0,2.0,Hit,21.74044153846154
+Rumble in the Bronx,7500000.0,32392047.0,12.314278,91.0,6.5,245.0,cn,Crime|Action|Comedy|Thriller,Crime,1995.0,1.0,Hit,4.3189396
+Boomerang,40000000.0,70100000.0,6.506983,117.0,5.4,139.0,en,Comedy|Romance,Comedy,1992.0,6.0,Hit,1.7525
+Chungking Express,,,6.778979,102.0,7.9,249.0,cn,Drama|Comedy|Romance,Drama,1994.0,7.0,,
+The Neverending Story III: Escape from Fantasia,17000000.0,,6.252377,95.0,4.4,105.0,en,Fantasy,Fantasy,1994.0,10.0,,
+Jade,50000000.0,9851610.0,11.418917,95.0,5.1,45.0,en,Action|Thriller|Mystery|Romance,Action,1995.0,10.0,Flop,0.1970322
+Down Periscope,,,5.184977,92.0,5.6,110.0,en,Comedy,Comedy,1996.0,3.0,,
+Up Close & Personal,60000000.0,,3.402749,119.0,5.9,51.0,en,Drama|Romance,Drama,1996.0,3.0,,
+The Birdcage,31000000.0,185260553.0,6.49968,117.0,6.7,303.0,en,Comedy,Comedy,1996.0,3.0,Hit,5.976146870967742
+Bad Boys,19000000.0,141407024.0,9.262184,118.0,6.5,1729.0,en,Action|Comedy|Crime|Thriller,Action,1995.0,4.0,Hit,7.442474947368421
+The Basketball Diaries,,,7.415144,102.0,7.2,472.0,en,Drama|Crime,Drama,1995.0,4.0,,
+Apollo 13,52000000.0,355237933.0,18.761467,140.0,7.3,1637.0,en,Drama,Drama,1995.0,6.0,Hit,6.831498711538462
+Rob Roy,28000000.0,31596911.0,10.193549,139.0,6.5,151.0,en,Adventure,Adventure,1995.0,4.0,Hit,1.1284611071428572
+Batman Forever,100000000.0,336529144.0,13.321354,121.0,5.2,1529.0,en,Action|Crime|Fantasy,Action,1995.0,6.0,Hit,3.36529144
+Belle de Jour,,,10.142662,101.0,7.3,163.0,fr,Drama|Romance,Drama,1967.0,5.0,,
+Blue in the Face,2000000.0,1275000.0,11.528147,83.0,6.8,28.0,en,Comedy,Comedy,1995.0,9.0,Flop,0.6375
+Casper,50000000.0,287928194.0,12.812539,100.0,6.0,1045.0,en,Fantasy|Comedy|Family,Fantasy,1995.0,5.0,Hit,5.75856388
+Congo,50000000.0,152022101.0,7.260574,109.0,5.0,214.0,en,Action|Adventure|Drama|Mystery|Science Fiction|Thriller,Action,1995.0,6.0,Hit,3.04044202
+Crimson Tide,53000000.0,157387195.0,8.657365,116.0,7.0,508.0,en,Action|Thriller|Drama,Action,1995.0,5.0,Hit,2.969569716981132
+Desperado,7000000.0,25405445.0,6.950458,104.0,6.8,898.0,en,Thriller|Action|Crime,Thriller,1995.0,8.0,Hit,3.6293492857142855
+Devil in a Blue Dress,27000000.0,16140822.0,4.646132,102.0,6.3,88.0,en,Drama|Mystery|Thriller,Drama,1995.0,9.0,Flop,0.5978082222222222
+Die Hard: With a Vengeance,90000000.0,366101666.0,15.138855,128.0,6.9,2094.0,en,Action|Thriller,Action,1995.0,5.0,Hit,4.067796288888889
+First Knight,55000000.0,127600435.0,15.178338,134.0,5.9,319.0,en,Action|Adventure|Drama|Romance,Action,1995.0,7.0,Hit,2.320007909090909
+Free Willy 2 - The Adventure Home,,,7.575098,95.0,5.5,130.0,en,Adventure,Adventure,1995.0,7.0,,
+Hackers,20000000.0,7563728.0,14.810519,107.0,6.2,406.0,en,Action|Crime|Thriller|Drama,Action,1995.0,9.0,Flop,0.3781864
+Johnny Mnemonic,25000000.0,19075720.0,11.715868,97.0,5.5,380.0,en,Adventure|Action|Drama|Science Fiction|Thriller,Adventure,1995.0,5.0,Flop,0.7630288
+Judge Dredd,90000000.0,113493481.0,8.184815,96.0,5.4,643.0,en,Science Fiction,Science Fiction,1995.0,6.0,Hit,1.2610386777777778
+Kids,1500000.0,7412216.0,4.877872,91.0,6.8,280.0,en,Drama|Crime,Drama,1995.0,7.0,Hit,4.941477333333333
+Living in Oblivion,500000.0,1148752.0,10.058329,89.0,7.2,64.0,en,Drama|Comedy,Drama,1995.0,1.0,Hit,2.297504
+Lord of Illusions,,,4.102409,119.0,5.9,87.0,en,Mystery|Horror|Thriller,Mystery,1995.0,8.0,,
+Mallrats,6000000.0,2122561.0,8.25547,94.0,6.8,400.0,en,Romance|Comedy,Romance,1995.0,10.0,Flop,0.35376016666666665
+Mighty Morphin Power Rangers: The Movie,15000000.0,66000000.0,7.024227,92.0,5.2,153.0,en,Action|Adventure|Science Fiction|Family|Fantasy,Action,1995.0,6.0,Hit,4.4
+The Net,22000000.0,110627965.0,13.304342,114.0,5.6,359.0,en,Crime|Drama|Mystery|Thriller|Action,Crime,1995.0,7.0,Hit,5.028543863636363
+Nine Months,,69660733.0,8.482834,103.0,5.5,171.0,en,Comedy,Comedy,1995.0,7.0,,

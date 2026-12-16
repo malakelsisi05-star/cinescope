@@ -1,0 +1,28 @@
+antecedents,consequents,support,confidence,lift
+"genres=Drama, genres=Thriller",genres=Crime,0.0273,0.3424,3.4196
+genres=Mystery,genres=Thriller,0.0347,0.6057,3.418
+genres=Adventure,genres=Action,0.0402,0.4954,3.2317
+genres=Crime,genres=Thriller,0.0469,0.468,2.6408
+"genres=Crime, genres=Drama",genres=Thriller,0.0273,0.4647,2.6226
+genres=Horror,genres=Thriller,0.0448,0.4122,2.3264
+genres=Science Fiction,genres=Action,0.025,0.3533,2.3043
+"genres=Comedy, genres=Drama",genres=Romance,0.0326,0.3348,2.1383
+"genres=Action, genres=Drama",genres=Thriller,0.0203,0.3753,2.1177
+genres=Crime,genres=Action,0.0318,0.3177,2.0724
+genres=Thriller,genres=Action,0.0551,0.311,2.0286
+genres=Action,genres=Thriller,0.0551,0.3595,2.0286
+genres=History,genres=Drama,0.025,0.769,1.6329
+genres=War,genres=Drama,0.023,0.7475,1.5874
+genres=Romance,genres=Comedy,0.0725,0.4629,1.5108
+genres=Romance,genres=Drama,0.1043,0.6663,1.4148
+genres=Family,genres=Comedy,0.0277,0.43,1.4032
+genres=Foreign,genres=Drama,0.0224,0.5938,1.261
+genres=Crime,genres=Drama,0.0587,0.5862,1.2447
+"genres=Crime, genres=Thriller",genres=Drama,0.0273,0.5821,1.2362
+"genres=Drama, genres=Romance",genres=Comedy,0.0326,0.3125,1.0199
+genres=Mystery,genres=Drama,0.0274,0.4775,1.0139
+"genres=Comedy, genres=Romance",genres=Drama,0.0326,0.4498,0.9551
+genres=Thriller,genres=Drama,0.0797,0.4495,0.9546
+"genres=Action, genres=Thriller",genres=Drama,0.0203,0.3675,0.7804
+genres=Action,genres=Drama,0.054,0.352,0.7476
+genres=Comedy,genres=Drama,0.0974,0.3178,0.6748

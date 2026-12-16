@@ -1,0 +1,4 @@
+method,threshold,Outlier rows,Percent of rows
+IQR,1.5,11372.0,25.0215
+Z-Score,3.0,1383.0,3.043
+Standard Deviation,3.0,1383.0,3.043

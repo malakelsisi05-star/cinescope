@@ -1,0 +1,11 @@
+method,k,silhouette,sse
+Hierarchical,2,0.6963,14232.8585
+Hierarchical,3,0.6749,11880.5736
+K-Means,2,0.6697,13843.0497
+K-Means,3,0.6215,11287.8201
+K-Means,5,0.431,7635.4082
+Hierarchical,5,0.4068,8325.8565
+Hierarchical,4,0.4038,9972.5162
+K-Means,4,0.3764,9044.125
+K-Means,6,0.2862,6789.2162
+Hierarchical,6,0.258,7351.8585

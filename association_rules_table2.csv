@@ -1,0 +1,45 @@
+support,itemsets
+0.4709,genres=Drama
+0.3064,genres=Comedy
+0.1772,genres=Thriller
+0.1566,genres=Romance
+0.1533,genres=Action
+0.1086,genres=Horror
+0.1043,"genres=Drama, genres=Romance"
+0.1001,genres=Crime
+0.0974,"genres=Comedy, genres=Drama"
+0.0914,genres=Documentary
+0.0812,genres=Adventure
+0.0797,"genres=Drama, genres=Thriller"
+0.0725,"genres=Comedy, genres=Romance"
+0.0708,genres=Science Fiction
+0.0644,genres=Family
+0.0587,"genres=Crime, genres=Drama"
+0.0573,genres=Mystery
+0.0551,"genres=Action, genres=Thriller"
+0.054,"genres=Action, genres=Drama"
+0.0537,genres=Fantasy
+0.0469,"genres=Crime, genres=Thriller"
+0.0449,genres=Animation
+0.0448,"genres=Horror, genres=Thriller"
+0.0402,"genres=Action, genres=Adventure"
+0.0377,genres=Foreign
+0.0372,genres=Music
+0.0347,"genres=Mystery, genres=Thriller"
+0.0326,"genres=Comedy, genres=Drama, genres=Romance"
+0.0325,genres=History
+0.0318,"genres=Action, genres=Crime"
+0.031,"genres=Action, genres=Comedy"
+0.0308,genres=War
+0.0277,"genres=Comedy, genres=Family"
+0.0274,"genres=Drama, genres=Mystery"
+0.0273,"genres=Crime, genres=Drama, genres=Thriller"
+0.025,"genres=Action, genres=Science Fiction"
+0.025,"genres=Drama, genres=History"
+0.0242,genres=Western
+0.0242,"genres=Adventure, genres=Drama"
+0.023,"genres=Drama, genres=War"
+0.0224,"genres=Drama, genres=Foreign"
+0.0204,"genres=Comedy, genres=Crime"
+0.0203,"genres=Action, genres=Drama, genres=Thriller"
+0.0202,"genres=Horror, genres=Science Fiction"

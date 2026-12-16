@@ -1,0 +1,6 @@
+index,precision,recall,f1-score,support
+Flop,0.681,0.486,0.567,325.0
+Hit,0.802,0.902,0.849,752.0
+accuracy,0.776,0.776,0.776,0.776
+macro avg,0.742,0.694,0.708,1077.0
+weighted avg,0.766,0.776,0.764,1077.0

@@ -1,0 +1,101 @@
+title,budget,revenue,popularity,runtime,vote_average,vote_count,original_language,genres,main_genre,release_year,release_month,success,roi,cluster
+The Hitcher,6000000.0,5844868.0,5.648114,97.0,6.9,192.0,en,Action|Horror|Thriller,Action,1986.0,2.0,Flop,0.9741446666666667,1
+The Past,11000000.0,10631747.0,9.166555,130.0,7.1,161.0,fr,Drama|Mystery,Drama,2013.0,5.0,Flop,0.9665224545454545,1
+The New World,30000000.0,30536013.0,7.694502,135.0,6.4,336.0,en,Drama|History|Romance,Drama,2005.0,12.0,Hit,1.0178671,1
+Schneider vs. Bax,3000000.0,,2.076154,94.0,5.8,19.0,nl,Comedy|Thriller,Comedy,2015.0,5.0,,,1
+Bleed,550000.0,,1.559758,82.0,4.3,17.0,en,Horror|Thriller,Horror,2016.0,3.0,,,1
+Silver Linings Playbook,21000000.0,205738714.0,14.488111,122.0,7.0,4840.0,en,Drama|Comedy|Romance,Drama,2012.0,9.0,Hit,9.797081619047619,0
+Take the Money and Run,1500000.0,,9.15948,85.0,7.0,177.0,en,Comedy|Crime,Comedy,1969.0,8.0,,,1
+Terms of Endearment,8000000.0,,8.785209,132.0,6.9,178.0,en,Drama|Comedy,Drama,1983.0,11.0,,,1
+Padre nuestro,54166.0,,0.312837,110.0,6.7,3.0,es,Drama|Thriller,Drama,2007.0,10.0,,,1
+EuroTrip,25000000.0,20796847.0,6.275468,93.0,6.5,673.0,en,Comedy,Comedy,2004.0,2.0,Flop,0.83187388,1
+Baby Driver,34000000.0,224511319.0,228.032744,113.0,7.2,2083.0,en,Action|Crime,Action,2017.0,6.0,Hit,6.6032740882352945,0
+Winged Migration,35866397.0,20217080.0,3.68993,98.0,7.1,50.0,fr,Documentary,Documentary,2001.0,12.0,Flop,0.5636774722590618,1
+Sunset,16000000.0,4594452.0,1.835663,102.0,5.6,15.0,en,Action|Comedy|Crime|Mystery|Thriller,Action,1988.0,4.0,Flop,0.28715325,1
+Tonight It's Me,25000.0,,0.233897,13.0,6.0,2.0,en,Drama|Romance,Drama,2014.0,3.0,,,1
+"It's a Mad, Mad, Mad, Mad World",9400000.0,60000000.0,13.266545,163.0,7.0,142.0,en,Action|Adventure|Comedy|Crime,Action,1963.0,11.0,Hit,6.382978723404255,1
+Superman III,39000000.0,75850624.0,9.614638,125.0,5.3,500.0,en,Comedy|Action|Adventure|Fantasy|Science Fiction,Comedy,1983.0,6.0,Hit,1.9448877948717949,1
+John Carter,260000000.0,284139100.0,14.670353,132.0,6.1,2170.0,en,Action|Adventure|Science Fiction,Action,2012.0,3.0,Hit,1.0928426923076924,0
+City of Ember,55000000.0,17869048.0,8.061467,90.0,6.2,614.0,en,Adventure|Family|Fantasy,Adventure,2008.0,10.0,Flop,0.3248917818181818,1
+Project X,18000000.0,18532286.0,10.000775,108.0,6.2,77.0,en,Drama,Drama,1987.0,4.0,Hit,1.0295714444444444,1
+The Pit and the Pendulum,2000000.0,,2.252625,97.0,5.7,29.0,en,Horror,Horror,1991.0,6.0,,,1
+Vegas Vacation,25000000.0,36400360.0,9.304901,93.0,6.0,175.0,en,Comedy,Comedy,1997.0,2.0,Hit,1.4560144,1
+Racing Stripes,30000000.0,93772522.0,4.817052,102.0,5.1,127.0,en,Comedy,Comedy,2005.0,1.0,Hit,3.125750733333333,1
+At Risk,5000000.0,,9.502186,90.0,3.4,9.0,en,TV Movie|Crime|Drama|Mystery,TV Movie,2010.0,4.0,,,1
+Butterfly,3000000.0,6000000.0,2.753674,96.0,7.2,44.0,es,Drama,Drama,1999.0,9.0,Hit,2.0,1
+Days of Glory,14500000.0,22963701.0,10.021547,128.0,6.7,96.0,fr,Drama|History|War,Drama,2006.0,5.0,Hit,1.5837035172413794,1
+Sylvia,7000000.0,10000000.0,11.37237,109.0,5.6,34.0,en,Drama|Romance,Drama,2003.0,10.0,Hit,1.4285714285714286,1
+The Sweeney,3730500.0,6294161.0,5.311336,112.0,5.7,110.0,en,Action|Drama|Crime,Action,2012.0,9.0,Hit,1.6872164589197158,1
+Reminiscence,500000.0,,1.156922,120.0,3.8,7.0,en,Horror|Thriller,Horror,2014.0,10.0,,,1
+Elle,9804690.0,2341534.0,8.226065,130.0,6.6,498.0,fr,Drama|Thriller,Drama,2016.0,5.0,Flop,0.23881774946479695,1
+Justin and the Knights of Valour,22000000.0,,6.574051,90.0,5.5,93.0,en,Animation|Adventure,Animation,2013.0,8.0,,,1
+SpaceCamp,18000000.0,9697739.0,6.41742,107.0,5.8,60.0,en,Family|Adventure,Family,1986.0,6.0,Flop,0.5387632777777778,1
+The Twilight Saga: Breaking Dawn - Part 1,110000000.0,712171856.0,25.9725,117.0,5.8,2622.0,en,Adventure|Fantasy|Romance,Adventure,2011.0,3.0,Hit,6.4742896,0
+Home Fries,15000000.0,10443316.0,2.312844,93.0,4.8,32.0,en,Drama|Comedy|Romance,Drama,1998.0,11.0,Flop,0.6962210666666667,1
+The Pacific,120000000.0,,6.092242,540.0,7.9,318.0,en,Action|Adventure|Drama|History|War,Action,2010.0,3.0,,,1
+Ringmaster,3500000.0,9247881.0,0.556435,90.0,3.8,13.0,en,Comedy,Comedy,1998.0,11.0,Hit,2.6422517142857145,1
+Red Victoria,5000.0,,0.074225,88.0,6.0,2.0,en,Comedy|Horror,Comedy,2008.0,3.0,,,1
+Die Hard: With a Vengeance,90000000.0,366101666.0,15.138855,128.0,6.9,2094.0,en,Action|Thriller,Action,1995.0,5.0,Hit,4.067796288888889,1
+Beastmaster 2: Through the Portal of Time,6000000.0,869325.0,4.038283,107.0,4.6,17.0,en,Action|Adventure|Fantasy|Science Fiction,Action,1991.0,6.0,Flop,0.1448875,1
+The Adventures of Pluto Nash,100000000.0,7103973.0,8.903754,95.0,4.4,143.0,en,Action|Comedy|Science Fiction,Action,2002.0,8.0,Flop,0.07103973,1
+Comment c'est Loin,2023920.0,,4.72778,90.0,7.2,177.0,fr,Comedy,Comedy,2015.0,12.0,,,1
+Be My Cat: A Film for Anne,10000.0,,0.339659,87.0,6.9,7.0,en,Horror|Thriller,Horror,2015.0,3.0,,,1
+The Guardian,70000000.0,55011732.0,10.031817,139.0,6.8,394.0,en,Action|Adventure|Drama,Action,2006.0,9.0,Flop,0.7858818857142857,1
+Dingo,200000.0,300000.0,0.124273,109.0,6.0,1.0,en,Drama|Music,Drama,1991.0,6.0,Hit,1.5,1
+Unleashed,45000000.0,50871113.0,7.90583,103.0,6.6,531.0,en,Action|Crime,Action,2005.0,2.0,Hit,1.1304691777777778,1
+Two Rabbits,2000000.0,1620436.0,2.315249,108.0,7.1,39.0,pt,Action|Crime|Drama,Action,2012.0,1.0,Flop,0.810218,1
+USS Seaviper,3000000.0,,1.029707,102.0,2.3,6.0,en,Action|Drama|War,Action,2012.0,5.0,,,1
+Dead Awake,3500000.0,,1.058119,92.0,4.3,12.0,en,Fantasy|Mystery|Thriller|Romance,Fantasy,2010.0,12.0,,,1
+Lord Save Us,980000.0,,0.005079,100.0,0.0,0.0,en,Documentary,Documentary,2008.0,6.0,,,1
+Cabiria,210.0,,0.704028,148.0,6.8,22.0,it,Drama|History,Drama,1914.0,6.0,,,1
+Once Upon a Time in America,30000000.0,,32.182851,229.0,8.3,1104.0,en,Drama|Crime,Drama,1984.0,2.0,,,1
+A Rage in Harlem,8000000.0,10400000.0,2.404818,115.0,5.8,17.0,en,Crime|Comedy,Crime,1991.0,5.0,Hit,1.3,1
+Lethal Weapon,15000000.0,120207127.0,13.183804,110.0,7.0,1367.0,en,Adventure|Action|Comedy|Thriller|Crime,Adventure,1987.0,3.0,Hit,8.013808466666667,1
+The Good Shepherd,85000000.0,59908565.0,11.057536,167.0,6.3,342.0,en,Drama|Thriller|History,Drama,2006.0,12.0,Flop,0.7048066470588236,1
+We Were Soldiers,75000000.0,114660784.0,11.34706,138.0,6.7,531.0,en,Action|History|War,Action,2002.0,3.0,Hit,1.5288104533333333,1
+Guardians of the Galaxy,170000000.0,773328629.0,53.291601,121.0,7.9,10014.0,en,Action|Science Fiction|Adventure,Action,2014.0,7.0,Hit,4.548991935294118,0
+A Royal Affair,8000000.0,7594693.0,8.168448,137.0,7.2,244.0,da,Drama|History|Romance,Drama,2012.0,3.0,Flop,0.949336625,1
+Love Me Tender,1000000.0,9000000.0,1.157582,89.0,5.5,21.0,en,Drama|Action|Western|Music|Romance,Drama,1956.0,11.0,Hit,9.0,1
+Apt Pupil,14000000.0,,15.352714,107.0,6.2,168.0,en,Drama|Thriller,Drama,1998.0,10.0,,,1
+Music of the Heart,27000000.0,14859394.0,3.104943,124.0,6.3,49.0,en,Drama,Drama,1999.0,10.0,Flop,0.550347925925926,1
+The Last Witch Hunter,90000000.0,146936910.0,13.412445,106.0,5.7,1345.0,en,Fantasy|Action|Adventure,Fantasy,2015.0,10.0,Hit,1.6326323333333332,1
+"Cougars, Inc.",1000000.0,,1.614276,81.0,5.3,20.0,en,Comedy|Drama,Comedy,2011.0,5.0,,,1
+All the Wrong Reasons,1105736.0,,0.492168,114.0,6.1,4.0,en,Comedy|Drama,Comedy,2013.0,11.0,,,1
+Smoke,7000000.0,8349430.0,5.552946,112.0,7.2,115.0,en,Comedy|Drama,Comedy,1995.0,6.0,Hit,1.1927757142857143,1
+Make-Out with Violence,150000.0,,0.41111,105.0,5.7,6.0,en,Comedy|Fantasy|Horror|Romance,Comedy,2008.0,4.0,,,1
+The Descendants,20000000.0,177243185.0,11.794753,115.0,6.7,956.0,en,Comedy|Drama,Comedy,2011.0,9.0,Hit,8.86215925,1
+Zambezia,20000000.0,,8.825276,83.0,5.3,69.0,en,Comedy|Animation|Adventure|Family,Comedy,2012.0,6.0,,,1
+Mercenary for Justice,15000000.0,,2.998537,91.0,4.3,27.0,en,Action|Thriller,Action,2006.0,4.0,,,1
+17 Girls,4141459.0,201607.0,5.109329,87.0,5.6,103.0,fr,Drama,Drama,2011.0,6.0,Flop,0.048680187344604886,1
+The Work and the Glory II: American Zion,6500000.0,2025032.0,0.797014,100.0,8.0,6.0,en,Drama,Drama,2005.0,10.0,Flop,0.3115433846153846,1
+The Water Horse,40000000.0,103071443.0,5.083211,112.0,6.3,293.0,en,Fantasy|Adventure|Family,Fantasy,2007.0,12.0,Hit,2.576786075,1
+Smart People,7000000.0,10569964.0,3.756539,95.0,5.8,74.0,en,Comedy|Drama|Romance,Comedy,2008.0,4.0,Hit,1.5099948571428572,1
+Antz,60000000.0,171757863.0,16.025625,83.0,6.0,1320.0,en,Adventure|Animation|Comedy|Family,Adventure,1998.0,10.0,Hit,2.86263105,1
+Puppet Master II,780000.0,,2.788831,88.0,5.8,32.0,en,Horror,Horror,1990.0,11.0,,,1
+Analyze This,80000000.0,176885658.0,7.634017,103.0,6.4,512.0,en,Comedy|Crime,Comedy,1999.0,3.0,Hit,2.211070725,1
+Creatures from the Abyss,250000.0,,0.539887,86.0,5.3,10.0,it,Science Fiction|Horror,Science Fiction,1994.0,1.0,,,1
+No Good Deed,13200000.0,53830415.0,24.644321,83.0,5.6,182.0,en,Crime|Thriller,Crime,2014.0,9.0,Hit,4.078061742424242,1
+Dead on Campus,1500000.0,,1.682861,88.0,4.7,14.0,en,Thriller|Drama,Thriller,2014.0,11.0,,,1
+The Desert Song,354000.0,,0.005051,123.0,0.0,0.0,en,Music,Music,1929.0,4.0,,,1
+Dog Day Afternoon,1800000.0,46665856.0,7.530126,125.0,7.6,685.0,en,Crime|Drama|Thriller,Crime,1975.0,8.0,Hit,25.925475555555554,1
+Parkland,10000000.0,653651.0,6.71518,94.0,5.8,128.0,en,History|Drama|Thriller|Mystery,History,2013.0,10.0,Flop,0.0653651,1
+Black & White: The Dawn of Assault,12000000.0,,1.091711,142.0,6.6,8.0,zh,Comedy|Action,Comedy,2012.0,1.0,,,1
+Savior,10000000.0,,3.699017,99.0,7.1,29.0,en,History|Drama|War,History,1998.0,11.0,,,1
+Flame & Citron,6500000.0,,3.46355,130.0,6.8,68.0,da,Crime|Drama|History|War,Crime,2008.0,3.0,,,1
+"Lock, Stock and Two Smoking Barrels",1350000.0,3897569.0,4.60786,105.0,7.5,1671.0,en,Comedy|Crime,Comedy,1998.0,3.0,Hit,2.8870881481481483,1
+The Interpreter,80000000.0,162944923.0,12.047671,128.0,6.2,400.0,en,Crime|Thriller,Crime,2005.0,4.0,Hit,2.0368115375,1
+Renaissance Man,40000000.0,24332324.0,4.985157,128.0,5.9,83.0,en,Comedy|War,Comedy,1994.0,6.0,Flop,0.6083081,1
+The Golden Bowl,15000000.0,,1.637394,130.0,6.5,21.0,en,Romance|Drama,Romance,2000.0,5.0,,,1
+Flight,31000000.0,161772375.0,10.973822,138.0,6.5,2449.0,en,Drama,Drama,2012.0,11.0,Hit,5.21846370967742,1
+Guardians,7000000.0,,10.830129,100.0,4.4,128.0,ru,Action|Fantasy|Science Fiction,Action,2017.0,2.0,,,1
+Fido,8000000.0,426224.0,5.284805,91.0,6.6,137.0,en,Romance|Comedy|Drama|Horror,Romance,2006.0,9.0,Flop,0.053278,1
+A Little Trip to Heaven,12000000.0,,2.16269,98.0,5.2,21.0,en,Drama|Thriller,Drama,2005.0,12.0,,,1
+A Patch of Blue,800000.0,6792000.0,2.46167,105.0,7.6,27.0,en,Drama|Romance,Drama,1965.0,12.0,Hit,8.49,1
+Demolition,10000000.0,1978592.0,6.925667,101.0,6.6,661.0,en,Comedy|Drama,Comedy,2016.0,4.0,Flop,0.1978592,1
+The Boy Next Door,4000000.0,52425855.0,10.200398,91.0,4.1,1034.0,en,Thriller,Thriller,2015.0,1.0,Hit,13.10646375,1
+Mars,2000000.0,,0.380933,100.0,5.0,2.0,ru,Comedy,Comedy,2004.0,11.0,,,1
+Bajirao Mastani,19500000.0,56000000.0,4.683689,150.0,7.2,71.0,hi,War|History|Romance,War,2015.0,12.0,Hit,2.871794871794872,1
+Banking on Bitcoin,100000.0,,1.815844,90.0,7.0,17.0,en,Documentary|History,Documentary,2016.0,12.0,,,1
+Cupid's Balls,2800000.0,,0.938866,100.0,5.3,10.0,no,Comedy,Comedy,2011.0,1.0,,,1
+Two Girls and a Guy,1000000.0,2057193.0,4.967667,84.0,5.4,25.0,en,Drama|Romance,Drama,1997.0,9.0,Hit,2.057193,1
+Glee: The Concert Movie,9000000.0,18663238.0,9.202416,84.0,6.9,81.0,en,Documentary|Music|Family,Documentary,2011.0,8.0,Hit,2.073693111111111,1
